@@ -22,4 +22,5 @@ def handle_SHPLG2(self):
     except Exception as e:
         logger.error(f"Error occurred while handling SHPLG2-1: {e}")
         data = {}
+    logger.debug(f"SHPLG2-1 data: {data}")
     return data

@@ -18,4 +18,5 @@ def handle_switch(self):
     res = requests.get(f"http://{self.this['device']['IP']}/status") #{self.this['InfoURL']}")
     y = ESP_parser.parse_ESP_switch(res.text)
     data['status'] = y
+    logger.debug(f"Switch data: {data}")
     return data

@@ -161,7 +161,7 @@ class Service:
             try:
                 #infos.pop('name', None)  # entfernen, da nicht relevant
                 logger.debug(f"try to reach server: {attempt}")
-                #logger.debug(f"posting to: http://{self.this['ServerName']}.local:{self.this['ServerPort']} data: {json.dumps(infos)}")
+                logger.debug(f"data: {infos}")
                 response = requests.post(f"http://{self.this['ServerName']}.local:{self.this['ServerPort']}", json=infos)
                 logger.debug(f"getting: {response}")
                 break

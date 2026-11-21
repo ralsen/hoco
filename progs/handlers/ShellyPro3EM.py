@@ -40,7 +40,7 @@ def handle_Pro3EM(self):
     data['total_aprt_power'] = em.get("total_aprt_power")  # Korrigiert: aprt_power statt apower 🟢
     data['total_act'] = emdata.get("total_act")  # Korrigiert: Keys heißen laut deinem JSON total_act und total_act_ret  🟢
     data['total_act_ret'] = emdata.get("total_act_ret")  # Korrigiert: Keys heißen laut deinem JSON total_act und total_act_ret  🟢
-    
+    logger.debug(f"S3PM-001PCEU16 data: {data}")    
     return data
 """
 {

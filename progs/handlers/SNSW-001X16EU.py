@@ -9,4 +9,5 @@ logging.getLogger('urllib3').setLevel(logging.WARNING)
 def handle_SNSW(self):
     logger.debug("Handling: SNSW-001X16EU")
     data = json.loads(self.this['response'].text)
+    logger.debug(f"SNSW-001X16EU data: {data}")
     return data

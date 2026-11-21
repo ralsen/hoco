@@ -23,5 +23,5 @@ def handle_DS1820(self):
         if channel and temp:
             data[f'Adress_{count}'] = channel
             data[f'Value_{count}'] = temp
-    
+    logger.debug(f"DS1820 data: {data}")
     return data

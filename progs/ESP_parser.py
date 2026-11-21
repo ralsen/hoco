@@ -59,7 +59,7 @@ def parse_ESP_main(text):
             keytrans = ESP_Trans.get(keysplit, 'NoTranslation')
             if keytrans == 'NoTranslation':
                 keytrans = Switch_Trans.get(keysplit, 'NoTranslation')
-            logger.debug(f"Parsing key: {key}, Translation: {keytrans}")
+            #logger.debug(f"Parsing key: {key}, Translation: {keytrans}")
             if keytrans == 'NoTranslation':
                 logger.warning(f"Key '{keysplit}' has no translation and will be ignored.")
             elif keytrans is not None:
@@ -69,6 +69,8 @@ def parse_ESP_main(text):
         data_dict["hostname"]
     except KeyError:
         data_dict["hostname"] = "ESP_Device ohne Hostname"
+    
+    logger.debug(f"Parsed ESP data: {data_dict}")
     return data_dict
 
 def parse_ESP_table(html: str) -> list[dict]:

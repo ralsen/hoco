@@ -16,4 +16,6 @@ def handle_S4PL(self):
     apowers = [v["apower"] for v in power.values() if isinstance(v, dict) and "apower" in v]
     for i in range(len(apowers)):
         data['power_'+ str(i)] = apowers[i]
+    
+    logger.debug(f"S4PL-00416EU data: {data}")
     return data

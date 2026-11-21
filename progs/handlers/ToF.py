@@ -18,4 +18,5 @@ def handle_tof(self):
     res = requests.get(f"http://{self.this['device']['IP']}/status") #{self.this['InfoURL']}")
     y = ESP_parser.parse_ESP_tof(res.text)
     data['distance'] = y
+    logger.debug(f"ToF data: {data}")
     return data
