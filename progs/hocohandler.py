@@ -184,7 +184,7 @@ class Service:
         if self.this['IP'] is None:
             logger.error(f"{self.name}: no IP address found")
             return result   
-        logger.debug(f"{self.name}: starting read with max_retries={max_retries}")     
+        logger.debug(f"starting reading from device {self.name} with max_retries={max_retries}")     
         for retry in range(max_retries):
             try:
                 res = requests.get(f"http://{self.this['IP']}/{self.this['InfoURL']}", timeout=5)
@@ -210,6 +210,4 @@ class Service:
         logger.debug(f"---> {self.name}: reading done: {result}")
         return result
             
-"""
-posting to: http://Server64.local:8080 data: {"Version": "V5.0f", "Hostname": "Buero-68C63A87FACE", "Type": "DS1820", "Hardw": "NODEMCU", "Chip-ID": "0x87face", "MAC-Address": "68:C6:3A:87:FA:CE", "Network": "janzneu", "Network-IP": "192.168.2.38", "Devicename": "Buero", "AP-Name": "ESPnet", "cfg-Size": "0x14c", "Hash": "0x8ffc96", "Display": "False", "uptime": "65 days - 4 hours - 1 minutes - 4 seconds", "Measuring cycle": "150 s (remainig: 24 s)", "Transmit cycle": "300 s (remaining: 20 s)", "PageReload cycle": "10 s", "Server": "192.168.2.5", "Port": "8080", "LED": "on", "Signal strength": "-77", "good Transmissions": "18761", "bad Transmissions": "7", "Pages delivered": "617", "Measurements": "37288"}
-"""
+            
