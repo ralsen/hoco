@@ -14,6 +14,7 @@ def handle_SHPLG2(self):
         data['name'] = self.this['device']['Hostname']
         data['Type'] = self.this['device']['Type']
         data['IP'] = self.this['device']['IP']
+        data['clearname'] = self.this['device']['clearname']
         text = json.loads(self.this['response'].text)
         data['Power'] = text['power']
         data['total'] = text['total']

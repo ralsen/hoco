@@ -9,5 +9,6 @@ logging.getLogger('urllib3').setLevel(logging.WARNING)
 def handle_3PM(self):
     logger.debug("Handling: S3PM-001PCEU16")
     data = json.loads(self.this['response'].text)
+    data['clearname'] = self.this['device']['clearname']
     logger.debug(f"S3PM-001PCEU16 data: {data}")
     return data

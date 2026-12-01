@@ -13,6 +13,7 @@ def handle_DS1820(self):
     data = ESP_parser.parse_ESP_main(text)
     data['name'] = self.this['device']['Hostname']
     data['IP'] = self.this['device']['IP']  
+    data['clearname'] = self.this['device']['clearname']
     data.pop('Network-IP', None)  # entfernen, da nicht relevant
     res = requests.get(f"http://{self.this['device']['IP']}/status") #{self.this['InfoURL']}")
     y = ESP_parser.parse_ESP_table(res.text)

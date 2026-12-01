@@ -9,5 +9,6 @@ logging.getLogger('urllib3').setLevel(logging.WARNING)
 def handle_SNPL(self):
     logger.debug("Handling: SNPL-00112EU")
     data = json.loads(self.this['response'].text)
+    data['clearname'] = self.this['device']['clearname']
     logger.debug(f"SNPL-00112EU data: {data}")
     return data

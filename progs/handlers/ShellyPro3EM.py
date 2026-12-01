@@ -12,6 +12,7 @@ def handle_Pro3EM(self):
     data['name'] = self.this['device']['Hostname']
     data['Type'] = self.this['device']['Type']
     data['IP'] = self.this['device']['IP']
+    data['clearname'] = self.this['device']['clearname']
     status_data = json.loads(self.this['response'].text)
     # Die beiden Haupt-Datenblöcke für die Energiemessung
     em = status_data.get("em:0", {})
