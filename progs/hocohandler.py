@@ -55,7 +55,7 @@ class DeviceHandler:
                 try:
                     device = self.DevList[this['Hostname']]
                 except KeyError:
-                    logger.warning(f"Device {this['Hostname']} not found in devs.yml. Please add it to the yml file.")
+                    logger.warning(f"Device {this['Hostname']} not found in {self.cfg['Devices']}. Please add it to the yml file.")
                     unknownDevices += 1
                     this['isknown'] = False
                     continue
