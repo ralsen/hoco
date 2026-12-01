@@ -62,6 +62,7 @@ class DeviceHandler:
                 this['IP'] = listener.devices[full_name]['IP']
                 this['Type'] = device['Type']
                 this['Template'] = self.DevList[device['Type']]
+                this['clearname'] = device['name']
                 this['Protocol'] = this['Template']['Protocol']
                 this['Cycle'] = device['Cycle']
                 this['Hardware'] = this['Template']['Hardware']
@@ -148,6 +149,8 @@ class Service:
             logger.debug("Gen 1 protocol")
         elif self.this['Protocol'] == 'Gen 2':
             logger.debug("Gen 2 protocol")
+        elif self.this['Protocol'] == 'Gen 3':
+            logger.debug("Gen 3 protocol")
         elif self.this['Protocol'] == 'ESP':
             logger.debug("ESP protocol")
         else:
