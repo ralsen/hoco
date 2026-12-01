@@ -8,7 +8,7 @@ Buero-68C63A87FACE:
     name:       Buero
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080        
 
 Schlafzimmer-DC4F2210C60E:
@@ -16,7 +16,7 @@ Schlafzimmer-DC4F2210C60E:
     name:       Schlafzimmer
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080        
 
 ToF_Sensor-BCDDC2243BF4:
@@ -24,7 +24,7 @@ ToF_Sensor-BCDDC2243BF4:
     name:       ToF_Sensor
     Cycle:      30
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Heizung-CC50E33BF64D:
@@ -32,7 +32,7 @@ Heizung-CC50E33BF64D:
     name:       Heizung
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080        
 
 Jan-CC50E35DA7A5:
@@ -40,7 +40,7 @@ Jan-CC50E35DA7A5:
     name:       Jan
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Keller-CC50E33C13D3:
@@ -48,7 +48,7 @@ Keller-CC50E33C13D3:
     name:       Keller
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Lars-Dach-CC50E33C0671:
@@ -56,7 +56,7 @@ Lars-Dach-CC50E33C0671:
     name:       Lars-Dach
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Lars-Zimmer-CC50E35DA8F3:
@@ -64,7 +64,7 @@ Lars-Zimmer-CC50E35DA8F3:
     name:       Lars-Zimmer
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 No-Name-7C87CEBE3DA8:
@@ -72,7 +72,7 @@ No-Name-7C87CEBE3DA8:
     name:       No-Name
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Schuppen-4417931BFF55:
@@ -80,7 +80,7 @@ Schuppen-4417931BFF55:
     name:       Schuppen
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Wintergarten-4091514EB45D:
@@ -88,7 +88,7 @@ Wintergarten-4091514EB45D:
     name:       Wintergarten
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Wohnzimmer-4417931C1AE0:
@@ -96,7 +96,7 @@ Wohnzimmer-4417931C1AE0:
     name:       Wohnzimmer
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Aqua-1-CC50E3531E58:
@@ -104,7 +104,7 @@ Aqua-1-CC50E3531E58:
     name:       Aqua-1
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Langsam-CC50E33C1768:
@@ -112,7 +112,7 @@ Langsam-CC50E33C1768:
     name:       Langsam
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 No-Name-8CCE4EDEB2F0:
@@ -120,7 +120,7 @@ No-Name-8CCE4EDEB2F0:
     name:       No-Name
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Schnell-AC0BFBD64174:
@@ -128,7 +128,7 @@ Schnell-AC0BFBD64174:
     name:       Schnell
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 Schuppen-Steckdose-ECFABC9BCC1D:
@@ -136,9 +136,8 @@ Schuppen-Steckdose-ECFABC9BCC1D:
     name:       Schuppen-Steckdose
     Cycle:      300
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
-            
 
 # -----------------------------------------------
 # shelly device definitions
@@ -148,30 +147,123 @@ ShellyPStripG4-98A3167B61A0:
     name:       Aquarium
     Cycle:      15
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
 
 shellyplug-083A8DF437C7:
     Type:       SHPLG2-1
-    Name:       Solar
-    Hostname:   hostname
+    name:       Solar
     Cycle:      15
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
     ServerPort: 8080
     
 ShellyPro3EM-ECE334F6A15C:
     Type:       S3PM-001PCEU16
-    Name:       ShellyPro3EM
-    Hostname:   Energymeter
+    name:       Energymeter
     Cycle:      15
     Retry:      3
-    ServerName: Server64
+    ServerName: Serv64
+    ServerPort: 8080
+
+ShellyPlugMG3-70AF09E5613C:
+    Type:       S3PL-30110EU
+    name:       Therme
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080
+
+ShellyPlugMG3-9070694E9EF4:
+    Type:       S3PL-30110EU
+    name:       Kühlschrank_Küche
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
     ServerPort: 8080    
+
+ShellyPlugMG3-70AF09E2D670:
+    Type:       S3PL-30110EU
+    name:       Kugellampen
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080    
+
+ShellyPlugMG3-08927257EFAC:
+    Type:       S3PL-30110EU
+    name:       Waschmaschine
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080    
+
+ShellyPlugMG3-70AF09E1AFF0:
+    Type:       S3PL-30110EU
+    name:       Geschirrspüler
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080    
+
+ShellyPlugMG3-70AF09E0B190:
+    Type:       S3PL-30110EU
+    name:       Kühlschrank_Keller
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080    
+
+ShellyPlugMG3-089272592414:
+    Type:       S3PL-30110EU
+    name:       IT
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080    
+
+ShellyPlugMG3-089272592458:
+    Type:       S3PL-30110EU
+    name:       DSL
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080    
+
+ShellyPlugMG3-B81F3F571C80:
+    Type:       S3PL-30110EU
+    name:       Mikrowelle
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080    
+
+ShellyPlugMG3-9070696D3304:
+    Type:       S3PL-30110EU
+    name:       Kaffeemaschine
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080  
+
+ShellyPlugMG3-9070696DAE9C:
+    Type:       S3PL-30110EU
+    name:       Fernseher
+    Cycle:      15
+    Retry:      3
+    ServerName: Serv64
+    ServerPort: 8080    
+
+
 
 # -----------------------------------------------
 # new device definitions as prototypes
 # -----------------------------------------------
+S3PL-30110EU:
+    Hardware: Shelly
+    Protocol: 'Gen 3'
+    InfoURL: rpc/Shelly.GetStatus
+    
 S3PM-001PCEU16:
     Hardware: Shelly
     Protocol: 'Gen 2'
