@@ -6,16 +6,16 @@ misc:
     
 module_loglevels:
     hoco: "INFO"
-    DS1820: "INFO"
+    DS1820: "DEBUG"
     S3PM-0011PCEU16: "INFO"
     config: "DEBUG"
-    S4PL-00416EU: "INFO"
+    S4PL-00416EU: "DEBUG"
     ShellyPro3EM: "DEBUG"
-    SHPLG2-1: "INFO"
-    SNPL-00112EU: "INFO"
-    SNSW-001X16EU: "INFO"
-    Switch: "INFO"
-    ToF: "INFO"
+    SHPLG2-1: "DEBUG"
+    SNPL-00112EU: "DEBUG"
+    SNSW-001X16EU: "DEBUG"
+    Switch: "DEBUG"
+    ToF: "DEBUG"
     threadmanager: "INFO"
     threadtools: "INFO"
     ESP_parser: "INFO"
@@ -73,7 +73,7 @@ DevServer:
 Files:
     DATASTORE_YML: 'datastore.yml'
     DIAGRAMS_YML: 'diagrams.yml'
-    DEVICES_YML: 'devs_shelly_strip.yml'
+    DEVICES_YML: 'devs.yml'
 
 suffixes:
     log: # '-%Y_%m_%d__%H-%M-%S'     #date and time
