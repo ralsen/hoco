@@ -52,13 +52,13 @@ class DeviceHandler:
                 this = self.allDevices[full_name]
                 this['FullName'] = full_name
                 this['Hostname'] = listener.devices[full_name]['info'].server.split('.')[0]  # Hostname extrahieren
+                this['isknown'] = True
                 try:
                     device = self.DevList[this['Hostname']]
                 except KeyError:
                     logger.warning(f"Device {this['Hostname']} not found in {self.cfg['Devices']}. Please add it to the yml file.")
                     unknownDevices += 1
                     this['isknown'] = False
-                    continue
                 this['IP'] = listener.devices[full_name]['IP']
                 this['Type'] = device['Type']
                 this['Template'] = self.DevList[device['Type']]
@@ -70,11 +70,13 @@ class DeviceHandler:
                 this['ServerPort'] = device['ServerPort']
                 this['ServerName'] = device['ServerName']
                 this['Retry'] = device['Retry']
-                this['isknown'] = True
                 this['service'] = Service(self.cfg, this)
                 logger.debug(f"device: '{this['Hostname']}' is defined in devs.yml.")
                 logger.debug(f"Protocol is {this['Protocol']}")
-                knownDevices += 1
+                if this['isknown']:
+                    knownDevices += 1
+                else:
+                    unknownDevices += 1
         else:
             logger.debug("No devices found in the network.")
                     
