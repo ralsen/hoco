@@ -59,6 +59,8 @@ class DeviceHandler:
                     logger.warning(f"Device {this['Hostname']} not found in {self.cfg['Devices']}. Please add it to the yml file.")
                     unknownDevices += 1
                     this['isknown'] = False
+                    this['isonline'] = False
+                    break
                 this['IP'] = listener.devices[full_name]['IP']
                 this['Type'] = device['Type']
                 this['Template'] = self.DevList[device['Type']]
@@ -70,6 +72,7 @@ class DeviceHandler:
                 this['ServerPort'] = device['ServerPort']
                 this['ServerName'] = device['ServerName']
                 this['Retry'] = device['Retry']
+                this['isonline'] = True
                 this['service'] = Service(self.cfg, this)
                 logger.debug(f"device: '{this['Hostname']}' is defined in devs.yml.")
                 logger.debug(f"Protocol is {this['Protocol']}")
@@ -206,10 +209,12 @@ class Service:
                 else:
                     raise ValueError(f"endpoint was we have no endpoint anymore")
             except Exception as e:
-                logger.debug(f"{self.name}: Retry {retry} failed.")
-                result = f"{self.name}: cant get data from device with {self.this['IP']} ({e})"
+                if self.this['isonline']:
+                    logger.debug(f"{self.name}: Retry {retry} failed.")
+                    result = f"{self.name}: cant get data from device with {self.this['IP']} ({e})"
                 if retry >= (max_retries-1):
                     logger.warning(f"{self.name}: All retries failed: {result}")
+                    self.this['isonline'] = False
                 time.sleep(2)  # kurze Pause vor dem nächsten Versuch
         logger.debug(f"{self.name}: needed {retry + 1} of {max_retries} retries.")
         logger.debug(f"---> {self.name}: reading done: {result}")
